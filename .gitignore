@@ -1,0 +1,6 @@
+google_drive/
+video/build/*.mp4
+video/build/*.wav
+video/build/*.f32
+video/build/list.txt
+video/out/
