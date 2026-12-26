@@ -4,3 +4,4 @@ video/build/*.wav
 video/build/*.f32
 video/build/list.txt
 video/out/
+__pycache__/
